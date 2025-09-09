@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: apistik
+    env: docker
+    plan: free
+    autoDeploy: true
+    region: ohio
+    envVars:
+      - key: DB_SERVER
+        sync: false
+      - key: DB_NAME
+        sync: false
+      - key: DB_USER
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: DB_TRUSTSERVERCERT
+        value: "yes"
